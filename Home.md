@@ -1,1 +1,1 @@
-Welcome to the ku-polls wiki!
+1. * Welcome to the ku-polls wiki!
