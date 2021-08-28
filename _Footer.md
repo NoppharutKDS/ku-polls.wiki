@@ -1,1 +1,1 @@
-* Vision[]
+* Vision[https://github.com/Isolation666/ku-polls/wiki/Vision]
