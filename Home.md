@@ -4,6 +4,6 @@ Welcome to the ku-polls wiki. This homepage is provide links to additional infor
 
 * [Vision](https://github.com/Isolation666/ku-polls/wiki/Vision)
 * [Requirements](https://github.com/Isolation666/ku-polls/wiki/Requirements)
-* [Iteration 1 Plan]()
+* [Iteration 1 Plan]
 
 
