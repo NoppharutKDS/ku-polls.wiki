@@ -2,8 +2,6 @@
 
 Welcome to the ku-polls wiki. This homepage is provide links to additional information about ku-polls for those who want to understand what ku-polls actually is or how it done.
 
-* [Vision](../../wiki/Vision-Statement)
-* [Requirements](../../wiki/Requirements)
-* [Iteration 1 Plan](../../wiki/Iteration-1-Plan)
-
-
+* [Vision](https://github.com/Isolation666/ku-polls/wiki/Vision-Statement)
+* [Requirements](https://github.com/Isolation666/ku-polls/wiki/Requirements)
+* [Iteration 1 Plan](https://github.com/Isolation666/ku-polls/wiki/Iteration-1-Plan)
