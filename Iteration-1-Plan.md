@@ -4,9 +4,9 @@ A working web app that displays poll questions, allows a visitor to select a pol
 
 ## Features
 
-1. Date/Time corresponding the Visitor
-2. 
-3.
+1. Date/Time corresponding the Visitor login
+2. The web application has no bug when running the homepage
+3. The administration login can activate 
 
 ## Acceptance Criteria
 
