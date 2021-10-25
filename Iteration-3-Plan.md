@@ -7,6 +7,8 @@ Apply authentication and use an incremental approach for beware/avoid the critic
 
 1. Add user to KU-poll so a user can login with username and password.
 2. User can logout.
+3. New user can create his/her own account.
+4. Require login in order to vote.
 
 
 ## Acceptance Criteria
