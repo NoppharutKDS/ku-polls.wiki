@@ -1,6 +1,6 @@
 ## Goal
 
-Apply authentication and use an incremental approach for beware/avoid the critical software security
+Make ku-polls have a login authentication and use an incremental approach for beware/avoid the critical software security.
 
 
 ## Features
